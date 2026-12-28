@@ -121,5 +121,3 @@ python test.py    # writes metrics and plots to test_results/
 ## Tech stack
 
 Python, PyTorch, PyTorch Geometric (GAT), GRU, scikit-learn, SUMO (TraCI/sumolib), NetworkX, Flask, NumPy/pandas, Matplotlib/Seaborn. Dataset: [METR-LA](https://github.com/liyaguang/DCRNN) (207 loop detectors on Los Angeles highways, 5-minute resolution).
-
-Capstone project, Group 12.
